@@ -6,6 +6,7 @@ import {
   CardTitle,
 } from '@databricks/appkit-ui/react';
 import { AnalyticsPage } from './pages/analytics/AnalyticsPage';
+import { LakebasePage } from './pages/lakebase/LakebasePage';
 import { GeniePage } from './pages/genie/GeniePage';
 
 const navLinkClass = ({ isActive }: { isActive: boolean }) =>
@@ -27,6 +28,9 @@ function Layout() {
           <NavLink to="/analytics" className={navLinkClass}>
             Analytics
           </NavLink>
+          <NavLink to="/lakebase" className={navLinkClass}>
+            Lakebase
+          </NavLink>
           <NavLink to="/genie" className={navLinkClass}>
             Genie
           </NavLink>
@@ -46,6 +50,7 @@ const router = createBrowserRouter([
     children: [
       { path: '/', element: <HomePage /> },
       { path: '/analytics', element: <AnalyticsPage /> },
+      { path: '/lakebase', element: <LakebasePage /> },
       { path: '/genie', element: <GeniePage /> },
     ],
   },

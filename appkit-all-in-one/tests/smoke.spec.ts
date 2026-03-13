@@ -7,6 +7,7 @@ const APP_CONFIG = {
   name: 'appkit-all-in-one',
   plugins: [
     'analytics',
+    'lakebase',
     'genie',
   ],
 } as const;
